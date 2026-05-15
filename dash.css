@@ -1,0 +1,335 @@
+*{
+  margin: 0; 
+  padding: 0; 
+}
+
+body{
+  background-color: #dfdfdf;
+  font-family: 'Courier New', Courier, monospace;
+  color: #333333;
+
+  display: flex;
+  flex-direction: column; 
+  min-height: 100vh; 
+}
+
+.dashboard-container {
+  display: flex;
+  align-items: stretch;
+  flex: 1; 
+}
+
+
+main {
+  flex: 1; 
+  padding: 30px;
+  background-color: #f8f9fa;
+}
+
+.container-cards {
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 20px; 
+}
+
+article {
+  display: flex; 
+  flex: 1; 
+  flex-direction: column; 
+  min-width: 250px; 
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+article h2 {
+  color: #004a8d;
+  margin-bottom: 10px;
+}
+article p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+nav {
+  width: 200px; 
+  background-color: #2c3e50; 
+  padding: 20px;
+
+  display: flex; 
+  flex-direction: column; 
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column; 
+  gap: 15px; 
+  padding: 0; 
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: #34495e;
+  color: #ffcc00;
+}
+.perfil-usuario {
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  color: white;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1); 
+
+  margin-top: auto; 
+}
+
+.perfil-usuario img {
+   border-radius: 50%; 
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.btn {
+  margin-top: auto; 
+  display: inline-block;
+  text-align: center;
+  background-color: #004a8d;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #003366;
+
+}
+ody {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    background-color: #e9ecef;
+    margin: 0;
+    padding: 20px;
+    color: #212529;
+}
+
+main {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+/* Tabela */
+.tabela-usuarios {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Cabeçalho azul escuro */
+.tabela-usuarios thead {
+    background-color: #2f4050;
+    color: white;
+}
+
+.tabela-usuarios th {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Linhas */
+.tabela-usuarios td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* Zebra suave */
+.tabela-usuarios tbody tr:nth-child(even) {
+    background-color: #f7f7f7;
+}
+
+/* Botão de editar */
+.btn-editar {
+    border: 1px solid #ccc;
+    background: white;
+    padding: 4px 8px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.btn-editar i {
+    font-size: 12px;
+}
+
+.btn-editar:hover {
+    background-color: #f0f0f0;
+}
+form {
+    max-width: 500px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-group input:focus {
+    border-color: blue;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);
+}
+
+.btn-salvar {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-cancelar {
+    margin-left: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.btn-cancelar:hover {
+    color: red;
+}
+ tbody tr:hover {
+      background-color: #f1f7ff;
+ }
+ 
+ .Ativo { background-color: #d4edda; color : #155724; padding:4px 8px; border-radius:8px; display:inline-block; cursor:pointer; border:1px solid rgba(21,87,36,0.12); font-weight:700; transition:background-color .15s ease; }
+ .Inativo { background-color: #f8d7da; color: #721c24; padding:4px 8px; border-radius:8px; display:inline-block; cursor:pointer; border:1px solid rgba(114,28,36,0.12); font-weight:700; transition:background-color .15s ease; }
+ 
+ .btn-add{
+    background-color: #004a8d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+ /* Só afeta a página de cadastro */
+.pagina-cadastro {
+    background-color: #eee;
+}
+
+/* NÃO mexe mais no body global */
+.pagina-cadastro .dashboard-container {
+    display: flex;
+}
+
+/* Área principal */
+.pagina-cadastro main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+/* CARD */
+.pagina-cadastro .form-wrapper {
+    width: 600px;
+    background: #f5f5f5;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Título */
+.pagina-cadastro .form-wrapper h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Texto */
+.pagina-cadastro .header-contente {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Campos */
+.pagina-cadastro .form-group {
+    margin-bottom: 15px;
+}
+
+.pagina-cadastro .form-group input,
+.pagina-cadastro .form-group select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+/* Botões */
+.pagina-cadastro .form-actions {
+    margin-top: 20px;
+}
+
+.pagina-cadastro .btn-salvar {
+    background: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pagina-cadastro .btn-salvar:hover {
+    background: darkgreen;
+}
+
+.pagina-cadastro .btn-cancelar {
+    margin-left: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background-color: #f0f0f0;
+}
+
+.container{
+    width: 500px;
+    margin: auto;
+    margin-top: 50px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+a{
+    text-decoration: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Lista de Usuários</h2>
+
+<table>
+
+<thead>
+<tr>
+    <th>Nome</th>
+    <th>Email</th>
+    <th>Ações</th>
+</tr>
+</thead>
+
+<tbody id="tabela">
+</tbody>
+
+</table>
+
+<br>
+
+<a href="cadastro.html">Voltar</a>
+
+</div>
+
+<script>
+
+let lista = JSON.parse(localStorage.getItem("usuarios")) || [];
+
+function mostrar(){
+
+    let tabela = document.getElementById("tabela");
+
+    tabela.innerHTML = "";
+
+    lista.forEach((usuario, index) => {
+
+        tabela.innerHTML += `
+        <tr>
+            <td>${usuario.nome}</td>
+            <td>${usuario.email}</td>
+
+            <td>
+                <button onclick="editar(${index})">Editar</button>
+
+                <button onclick="excluir(${index})">Excluir</button>
+            </td>
+        </tr>
+        `;
+    });
+}
+
+function excluir(index){
+
+    lista.splice(index,1);
+
+    localStorage.setItem("usuarios", JSON.stringify(lista));
+
+    mostrar();
+}
+
+function editar(index){
+
+    let novoNome = prompt("Digite o novo nome");
+
+    let novoEmail = prompt("Digite o novo email");
+
+    lista[index].nome = novoNome;
+    lista[index].email = novoEmail;
+
+    localStorage.setItem("usuarios", JSON.stringify(lista));
+
+    mostrar();
+}
+
+mostrar();
+
+</script>
+
+</body>
+</html>

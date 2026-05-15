@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #2c3e50; /* fundo claro */
+}
+
+/* CENTRALIZAÇÃO */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CARD */
+.login-box {
+    background: #edeaea;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* TÍTULO */
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* TEXTO */
+.login-box p {
+    text-align: center;
+    color: #c00000;
+    font-size: 14px;
+}
+
+/* LABEL */
+.login-box label {
+    font-weight: bold;
+    color: #333;
+}
+
+/* INPUT */
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÃO */
+.login-box button {
+    background-color: #004a8d;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #004a8d;
+}
+
+/* ERRO */
+.erro-box {
+    background-color: #ffe5e5; /* vermelho clarinho */
+    color: #cc0000; /* texto vermelho */
+    padding: 12px;
+    border-radius: 10px; /* bordas arredondadas */
+    border: 1px solid #ff9999;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
